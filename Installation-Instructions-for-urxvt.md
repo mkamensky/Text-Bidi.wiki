@@ -9,7 +9,7 @@ echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.profile
 echo 'export MANPATH=$HOME/perl5/man:$MANPATH' >> ~/.profile
 ```
 
-2. Install the fribidi and fribidi library together with its headers through your distributions package manager.
+2. Install the fribidi library together with its headers through your distributions package manager.
     For example in Opensuse `fribidi` and `fribidi-devel`. 
     In Debian derivates such as Ubuntu or Linux Mint, `libfribi-bin` and `libfribidi-dev`. 
 
