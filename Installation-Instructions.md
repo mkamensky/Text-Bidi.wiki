@@ -22,4 +22,4 @@ wget -O ~/.urxvt/ext/bidi https://metacpan.org/release/Text-Bidi/source/misc/bid
 
 and appending `bidi` to the list right to the `Urxvt.perl-ext` entry in `~/.Xresources`.
 
-5. Either log out and log in again, or reload `.Xresources` by `xrdb merge `~/.Xresources` and killing and restarting all `urxvtd`, `urxvtc` and `urxvt` processes.
+5. Either log out and log in again, or reload `.Xresources` by `xrdb merge ~/.Xresources` and killing and restarting all `urxvtd`, `urxvtc` and `urxvt` processes.
