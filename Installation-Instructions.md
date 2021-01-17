@@ -1,0 +1,25 @@
+To add bidi support to URxvt:
+
+1. Install a minimal CPAN package manager such as cpanminus, "a script to get, unpack, build and install modules from CPAN and does nothing else", as [follows](https://stackoverflow.com/a/2980715)
+
+```sh
+wget -O- http://cpanmin.us | perl - -l ~/perl5 App::cpanminus local::lib
+eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`
+echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.profile
+echo 'export MANPATH=$HOME/perl5/man:$MANPATH' >> ~/.profile
+```
+
+2. Install the fribidi and fribidi library together with its headers through your distributions package manager; for example in Opensuse `fribidi` and `fribidi-devel`. In Debian derivates such as Ubunto or Linux Mint, `libfribi-bin` and `libfribidi-dev`. 
+
+3. Install the `Text::Bidi` CPAN package by `cpanm Text::Bidi`.
+
+4. Add the `URxvt` extension `bidi` by 
+
+```sh
+mkdir -p ~/.urxvt/ext
+wget -O ~/.urxvt/ext/bidi https://metacpan.org/release/Text-Bidi/source/misc/bidi?raw=1 
+```
+
+and appending `bidi` to the list right to the `Urxvt.perl-ext` entry in `~/.Xresources`.
+
+5. Either log out and log in again, or reload `.Xresources` by `xrdb merge `~/.Xresources` and killing and restarting all `urxvtd`, `urxvtc` and `urxvt` processes.
