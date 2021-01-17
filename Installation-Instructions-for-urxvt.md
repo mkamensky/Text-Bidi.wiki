@@ -22,6 +22,6 @@ mkdir -p ~/.urxvt/ext
 wget -O ~/.urxvt/ext/bidi https://metacpan.org/release/Text-Bidi/source/misc/bidi?raw=1 
 ```
 
-and appending `bidi` to the list right to the `Urxvt.perl-ext` entry in `~/.Xresources`.
+and appending `bidi` to the list right to the `Urxvt.perl-ext` entry in `~/.Xresources`. Additional resources are documented in the plugin file.
 
 5. Either log out and log in again, or reload `.Xresources` by `xrdb merge ~/.Xresources` and killing and restarting all `urxvtd`, `urxvtc` and `urxvt` processes.
