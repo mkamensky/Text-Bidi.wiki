@@ -25,3 +25,12 @@ wget -O ~/.urxvt/ext/bidi https://metacpan.org/release/Text-Bidi/source/misc/bid
 and appending `bidi` to the list right to the `Urxvt.perl-ext` entry in `~/.Xresources`. Additional resources are documented in the plugin file.
 
 5. Either log out and log in again, or reload `.Xresources` by `xrdb merge ~/.Xresources` and killing and restarting all `urxvtd`, `urxvtc` and `urxvt` processes.
+
+6. To (optionally) inform the text editor Vim of the newly won bidi capabilities of URxvt, add the following lines to `~/.vimrc`:
+
+```vim
+" URxvt supports bidi by bidi extension
+if &term =~ '^rxvt-unicode'
+  set termbidi
+endif
+```
