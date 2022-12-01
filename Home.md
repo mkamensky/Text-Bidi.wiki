@@ -1,1 +1,1 @@
-Welcome to the Text-Bidi wiki!
+Welcome to the Text-Bidi wiki, where you can find [Installation Instructions for uRxvt](Installation-Instructions-for-urxvt).
