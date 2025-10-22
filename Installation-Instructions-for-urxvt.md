@@ -1,5 +1,7 @@
 To add bidi support to URxvt:
 
+0. On a Debian derivative, such as Ubuntu, install `libtext-bidi-perl` and skip towards 4. Otherwise:
+
 1. Install a minimal CPAN package manager such as cpanminus, "a script to get, unpack, build and install modules from CPAN and does nothing else", as [follows](https://stackoverflow.com/a/2980715)
 
 ```sh
